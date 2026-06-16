@@ -1,0 +1,18 @@
+# Dependencies
+**/node_modules
+
+# Environment variables
+**/.env
+
+# Build files
+**/dist
+**/.vite
+
+# Uploads
+backend/uploads
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
